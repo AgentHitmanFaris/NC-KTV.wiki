@@ -2,14 +2,14 @@
 
 This guide will help you set up NC-KTV on your Windows system.
 
-## 📋 Requirements
+## Requirements
 
 - **Operating System**: Windows 10 or 11 (64-bit)
 - **Python**: 3.10+ (Recommended: use the included `python_embed` if available)
 - **FFmpeg**: Required for audio/video processing.
 - **GPU (Optional but Recommended)**: NVIDIA GPU with CUDA support for faster vocal separation and transcription.
 
-## 🔧 Step-by-Step Setup
+## Step-by-Step Setup
 
 ### 1. FFmpeg Installation
 NC-KTV requires FFmpeg to be installed and added to your system PATH.
@@ -32,7 +32,7 @@ pip install torch torchaudio --index-url https://download.pytorch.org/whl/cu118
 ### 4. Machine Learning Models
 Small models will be downloaded automatically on first run. For high-quality vocal separation, ensure you have sufficient disk space for UVR models.
 
-## 🚀 Launching the App
+## Launching the App
 Run the PowerShell script in the root directory:
 ```powershell
 ./"Launch NC-KTV.ps1"
